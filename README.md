@@ -2,8 +2,8 @@
 
 > The complete, beginner-friendly guide to receiving and sending email from your own domain (like `hi@yourdomain.com`) for free, using Cloudflare Email Routing and Gmail — no paid mailbox required!
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://makeapullrequest.com/)
 [![GitHub stars](https://img.shields.io/github/stars/jishnuteegala/custom-domain-email-guide?style=social)](https://github.com/jishnuteegala/custom-domain-email-guide)
 
 ## ✨ Features
@@ -87,7 +87,7 @@ The key insight: **your domain has no mail server, and it doesn't need one.** Cl
 Before starting, ensure you have:
 
 - **A domain** you own (any registrar)
-- **Cloudflare managing your domain's DNS** — Email Routing requires it. If your DNS is elsewhere, [add your site to Cloudflare](https://developers.cloudflare.com/fundamentals/setup/manage-domains/add-site/) (free plan) and update your nameservers at your registrar first.
+- **Cloudflare managing your domain's DNS** — Email Routing requires it. If your DNS is elsewhere, [add your site to Cloudflare](https://developers.cloudflare.com/fundamentals/manage-domains/add-site/) (free plan) and update your nameservers at your registrar first.
 - **A Gmail account** (a regular free one is fine) for Part 2
 - **2-Step Verification enabled** on your Google account (required for app passwords)
 
@@ -228,7 +228,7 @@ Email Routing also works on subdomains (e.g. `hi@mail.yourdomain.com`) — add t
 
 ### Route to a Worker
 
-Beyond forwarding, Cloudflare can pipe incoming email into a [Worker](https://developers.cloudflare.com/email-routing/email-workers/) for custom processing — auto-replies, filtering, webhooks. Out of scope for this guide, but good to know it exists.
+Beyond forwarding, Cloudflare can pipe incoming email into a [Worker](https://developers.cloudflare.com/email-service/api/route-emails/email-handler/) for custom processing — auto-replies, filtering, webhooks. Out of scope for this guide, but good to know it exists.
 
 ---
 
@@ -409,10 +409,10 @@ This guide is released under the **MIT License** - see the [LICENSE](LICENSE) fi
 
 ## Additional Resources
 
-- [Cloudflare Email Routing documentation](https://developers.cloudflare.com/email-routing/)
+- [Cloudflare Email Service documentation](https://developers.cloudflare.com/email-service/)
 - [Gmail: Send emails from a different address or alias](https://support.google.com/mail/answer/22370)
 - [Google: Sign in with app passwords](https://support.google.com/accounts/answer/185833)
-- [Cloudflare: Email Routing limits](https://developers.cloudflare.com/email-routing/limits/)
+- [Cloudflare: Email Routing limits](https://developers.cloudflare.com/email-service/platform/limits/#email-routing-limits)
 
 ---
 
